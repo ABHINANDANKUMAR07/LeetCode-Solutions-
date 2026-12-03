@@ -51,7 +51,6 @@ public:
             }    
         
     }
-    
     void addAtIndex(int index, int val) {
         int n=0;
         Node* temp=head,*temp1,*temp2;
@@ -86,10 +85,7 @@ public:
                         temp2=temp;    
                         temp=temp->next;    
                     }
-            }    
-
-
-        
+            }         
     }
     void deleteAtIndex(int index) {
         int n=0;
@@ -156,8 +152,6 @@ public:
                         count++;
                     }
             }    
-        
-        
     }
 };
 
