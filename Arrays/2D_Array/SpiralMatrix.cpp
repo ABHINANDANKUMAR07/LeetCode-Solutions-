@@ -24,11 +24,7 @@ public:
                             ans.push_back(matrix[l][left]);
                         left++;    
                     }    
-                    
-
             }
         return ans;    
-        
-        
     }
 };
